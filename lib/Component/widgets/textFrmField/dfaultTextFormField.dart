@@ -65,7 +65,6 @@ class DefaultFormField extends StatelessWidget {
                   ),
                 )
               : null,
-          // prefix: prefix != null ? Icon(prefix) : null,
           enabledBorder: OutlineInputBorder(
             borderRadius: BorderRadius.circular(15.r),
             borderSide: BorderSide(

@@ -22,9 +22,7 @@ class DioHelper {
   }
   ////////////////////////////////////////////
 
-  static Future<Response> getAIPlan({
-    required String endpoint,
-  }) async {
+  static Future<Response> getAIPlan({required String endpoint}) async {
     /*dio!.options.headers['Authorization'] =
         'Bearer ${AppConstants.accessToken}';*/
     dio!.options.baseUrl = AppConstants.baseUrl;
