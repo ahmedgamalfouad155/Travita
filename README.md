@@ -1,6 +1,10 @@
 # 🧳 Travita – Smart Travel Companion
 
 Travita is a smart mobile app built with Flutter, designed to help travelers effortlessly plan and organize their trips. It leverages AI technologies to deliver a personalized travel experience, including image-based place search, automated trip planning, and budget-based recommendations.
+---
+## 📽️ Demo
+
+👉 [Click here to watch the demo](https://drive.google.com/file/d/1ClGAs_dgikIpVLlkZ9zh9yqAgwqH-bbk/view?usp=sharing)
 
 ---
 
