@@ -66,13 +66,14 @@ Travita offers innovative features to address these challenges:
 ## 🧠 System Analysis
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ahmedgfouad/Travita/master/1.png" width="400"/>
-  <img src="https://raw.githubusercontent.com/ahmedgfouad/Travita/master/2.png" width="400"/>
+<img src="https://github.com/ahmedgamalfouad155/Travita/raw/main/1.png" width="400"/>
+<img src="https://github.com/ahmedgamalfouad155/Travita/raw/main/2.png" width="400"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ahmedgfouad/Travita/master/3.png" width="400"/>
-  <img src="https://raw.githubusercontent.com/ahmedgfouad/Travita/master/4.png" width="400"/>
+<img src="https://github.com/ahmedgamalfouad155/Travita/raw/main/3.png" width="400"/>
+<img src="https://github.com/ahmedgamalfouad155/Travita/raw/main/4.png" width="400"/>
+
 </p>
 
 ---
@@ -80,7 +81,8 @@ Travita offers innovative features to address these challenges:
 ## 🏗️ System Architecture
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ahmedgfouad/Travita/master/5.png" width="600"/>
+  <img src="https://github.com/ahmedgamalfouad155/Travita/raw/main/5.png" width="600"/>
+
 </p>
 
 ---
@@ -88,7 +90,8 @@ Travita offers innovative features to address these challenges:
 ## 🧑‍💻 System Implementation
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ahmedgfouad/Travita/master/6.png" width="600"/>
+  <img src="https://github.com/ahmedgamalfouad155/Travita/raw/main/6.png" width="600"/>
+
 </p>
 
 ---
